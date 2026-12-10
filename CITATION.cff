@@ -13,3 +13,19 @@ repository-code: "https://github.com/BenFrohman/FermatQuinticHost"
 license: Apache-2.0
 date-released: "2026-11-04"
 version: "1.1.0"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.23652989
+    description: 'Zenodo concept DOI (all versions): FermatQuinticHost: Lean 4 Certificates for the Fermat Quintic Fourfold in P^5 - Smoothness, Jacobian-Ring Hodge Numbers (0, 120, 580, 120), and the Dwork Members psi = 1 (singular) and psi = 2 (smooth)'
+  - type: doi
+    value: 10.5281/zenodo.23867531
+    description: 'Zenodo concept DOI (all versions): FermatQuinticHost: Init-Only Lean 4.22 Host Certificate for the Fermat Quintic Fourfold V(F_5) in P^5'
+  - type: doi
+    value: 10.5281/zenodo.23867532
+    description: 'Zenodo current version v1.0.1 (2026-11-01): FermatQuinticHost: Init-Only Lean 4.22 Host Certificate for the Fermat Quintic Fourfold V(F_5) in P^5'
+  - type: doi
+    value: 10.5281/zenodo.24190680
+    description: 'Zenodo concept DOI (all versions): A Lean 4 Host Certificate for the Fermat Quintic Fourfold: Smoothness via the Jacobian Criterion and Euler Identity'
+  - type: doi
+    value: 10.5281/zenodo.24190681
+    description: 'Zenodo current version (2026-11-13): A Lean 4 Host Certificate for the Fermat Quintic Fourfold: Smoothness via the Jacobian Criterion and Euler Identity'
